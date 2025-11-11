@@ -1,0 +1,17 @@
+{
+  "name": "latihan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "javascript",
+    "latihan"
+  ],
+  "author": "Didi Supriadi",
+  "license": "MIT",
+  "type": "module"
+}
